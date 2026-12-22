@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "totempicker",
+  "version": "1.0.0",
+  "name": "Totem Picker",
+  "description": "Press Right Shift to pick a totem look. Totem textures are from Vex Client (GPL-3.0).",
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "totempicker.TotemPicker"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

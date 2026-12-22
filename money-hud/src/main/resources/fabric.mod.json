@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "moneyhud",
+  "version": "1.0.0",
+  "name": "Money HUD",
+  "description": "Right Control: profit tracker, payment alerts and streaks.",
+  "license": "GPL-3.0-only",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "moneyhud.MoneyHud"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
